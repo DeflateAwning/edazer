@@ -193,6 +193,8 @@ Contributions are highly welcome!
 
 https://github.com/adarsh-79/edazer
 
+See the `CONTRIBUTING.md` guide to setup your environment.
+
 ---
 
 ## License

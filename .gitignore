@@ -1,6 +1,9 @@
 # store sensitive data (non env vars)
 secrets.json
 
+# Ignore uv lockfile because this is a library.
+uv.lock
+
 # Python virtual environments
 .venv/
 venv/

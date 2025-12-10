@@ -26,11 +26,14 @@ dependencies = [
     "pyarrow>=10.0.0",
     "itables>=2.4.4",
     # "ydata_profiling>=4.16.1"
+    "typing-extensions>=4.15.0",
 ]
 
 [dependency-groups]
 dev = [
+    "pyright>=1.1.407",
     "pytest>=9.0.2",
+    "ruff>=0.14.8",
 ]
 
 [project.urls]
